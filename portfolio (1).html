@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duraipandi J - Full Stack Developer Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Duraipandi J</div>
+      <ul class="nav-menu">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH CANVAS ANIMATION -->
+  <section id="hero" class="hero-section">
+    <canvas id="scroll-canvas"></canvas>
+    <div class="hero-content">
+      <h1 class="hero-name">Duraipandi J</h1>
+      <h2 class="hero-title">Full Stack Developer | React.js | Node.js | Web Development</h2>
+      <p class="hero-tagline">Enthusiastic Computer Science student building modern web applications with passion for coding and problem-solving.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p class="about-text">
+          Enthusiastic Computer Science student with a strong foundation in web development. Familiar with HTML, CSS, JavaScript, and modern frameworks like React.js and Node.js. Passionate about coding, problem-solving, and learning new technologies. Seeking a developer role to apply programming skills and grow as a software professional. Experienced in building automation bots and full-stack web applications.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">Skills & Tech Stack</h2>
+      <div class="skills-grid">
+        
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>Frontend Development</h3>
+          <ul class="skill-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React.js</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend Development</h3>
+          <ul class="skill-list">
+            <li>Node.js</li>
+            <li>Python</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>Programming Languages</h3>
+          <ul class="skill-list">
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C (Basic)</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🤖</div>
+          <h3>Automation</h3>
+          <ul class="skill-list">
+            <li>UiPath (RPA)</li>
+            <li>Process Automation</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">📊</div>
+          <h3>Tools & Software</h3>
+          <ul class="skill-list">
+            <li>MS Office (Word, Excel)</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎯</div>
+          <h3>Soft Skills</h3>
+          <ul class="skill-list">
+            <li>Teamwork</li>
+            <li>Adaptability</li>
+            <li>Quick Learning</li>
+            <li>Logical Thinking</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        
+        <div class="project-card">
+          <div class="project-icon">🤖</div>
+          <h3>Loan Apply Utility Bot</h3>
+          <p>Automated loan application process bot that reads data from Excel, fills forms, and submits applications automatically using UiPath</p>
+          <div class="project-tags">
+            <span class="tag">UiPath</span>
+            <span class="tag">RPA</span>
+            <span class="tag">Automation</span>
+            <span class="tag">Excel</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📄</div>
+          <h3>PDF Splitter Bot</h3>
+          <p>UiPath automation bot designed to split PDF documents efficiently and accurately</p>
+          <div class="project-tags">
+            <span class="tag">UiPath</span>
+            <span class="tag">PDF Processing</span>
+            <span class="tag">Automation</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📚</div>
+          <h3>Student Attendance Tracking System</h3>
+          <p>Full-featured web application for managing student attendance with login, marking, and report generation capabilities</p>
+          <div class="project-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🛒</div>
+          <h3>E-commerce Website</h3>
+          <p>Simple e-commerce platform with product listing, shopping cart, and order management features built with React.js and Node.js</p>
+          <div class="project-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Full Stack</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="education-content">
+        
+        <div class="education-card">
+          <h3>Bachelor of Engineering - Computer Science</h3>
+          <h4>Alagappa Chettiar Government College of Engineering & Technology, Karaikudi</h4>
+          <p class="education-year">2022 – 2026</p>
+          <p class="education-grade">CGPA: 7.4</p>
+        </div>
+
+        <div class="education-card">
+          <h3>Higher Secondary (HSC)</h3>
+          <h4>Sri Varadha Venkataramana Higher Secondary School, Venkatachalapuram, Theni</h4>
+          <p class="education-year">2021 – 2022</p>
+          <p class="education-grade">85%</p>
+        </div>
+
+        <div class="education-card">
+          <h3>SSLC</h3>
+          <h4>SRG Government High School, Srirengapuram, Theni</h4>
+          <p class="education-year">2019 – 2020</p>
+          <p class="education-grade">84%</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-content">
+        
+        <div class="contact-info">
+          
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <h3>Phone</h3>
+              <p>+91 63855 57714</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:duraiyan100Z@gmail.com">duraiyan100Z@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h3>Location</h3>
+              <p>Theni, Tamil Nadu, India</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🔗</div>
+            <div>
+              <h3>LinkedIn</h3>
+              <p><a href="https://www.linkedin.com/in/duraipandi-j-abb354364" target="_blank">linkedin.com/in/duraipandi-j-abb354364</a></p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Built with passion for web development and technology</p>
+      <p>&copy; 2025 Duraipandi J. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <div id="chat-wrapper">
+    <button id="chat-toggle" class="chat-btn">
+        <span class="icon">💬</span>
+    </button>
+
+    <div id="chat-container" class="chat-hidden">
+        <div class="chat-header">
+            <h3>Duraipandi's AI Assistant</h3>
+            <button id="close-chat">&times;</button>
+        </div>
+        <div id="chat-messages">
+            <div class="message bot-msg">Hi! I'm Duraipandi's virtual assistant. Ask me anything about his projects or skills!</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off">
+            <button id="chat-send">Send</button>
+        </div>
+    </div>
+</div>
+  <script src="portfolio.js"></script>
+</body>
+</html>
